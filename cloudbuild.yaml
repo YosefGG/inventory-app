@@ -14,7 +14,7 @@ steps:
   - name: 'gcr.io/cloud-builders/docker'
     id: Build-Docker-Image
     args:
-      - 'build' 
+      - 'build'
       - '-t'
       - '${_IMAGE_NAME}:$COMMIT_SHA'
       - '.'
